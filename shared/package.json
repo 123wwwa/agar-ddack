@@ -1,0 +1,8 @@
+{
+    "name": "@agarddack/shared",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Constants and level formulas used by both the client and the server",
+    "license": "Apache-2.0",
+    "main": "index.js"
+}

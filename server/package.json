@@ -1,0 +1,28 @@
+{
+    "name": "@agarddack/server",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Game server, matchmaking and HTTP API of 아가딱",
+    "license": "Apache-2.0",
+    "main": "src/index.js",
+    "engines": {
+        "node": ">=22.13"
+    },
+    "scripts": {
+        "start": "node src/index.js",
+        "dev": "node --watch src/index.js --noconsole",
+        "test": "node --test \"test/**/*.test.js\"",
+        "bench": "node scripts/benchmark.js"
+    },
+    "dependencies": {
+        "@agarddack/shared": "1.0.0",
+        "cors": "^2.8.5",
+        "express": "^5.3.0",
+        "express-rate-limit": "^8.7.6",
+        "ini": "^7.0.0",
+        "jose": "^5.10.0",
+        "mariadb": "^3.5.6",
+        "multer": "^2.5.0",
+        "ws": "^8.23.4"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "name": "@agarddack/client",
+    "version": "1.0.0",
+    "private": true,
+    "license": "Apache-2.0",
+    "type": "module",
+    "scripts": {
+        "dev": "next dev -p 3000",
+        "build": "next build",
+        "start": "next start -p 3000",
+        "test": "node --test \"test/**/*.test.js\""
+    },
+    "dependencies": {
+        "@agarddack/shared": "^1.0.0",
+        "@fingerprintjs/fingerprintjs": "^3.4.2",
+        "@fortawesome/fontawesome-free": "^7.3.1",
+        "firebase": "^12.19.0",
+        "next": "^16.5.3",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1",
+        "react-snowfall": "^2.4.0"
+    },
+    "devDependencies": {
+        "autoprefixer": "^10.7.1",
+        "postcss": "^8.5.35",
+        "tailwindcss": "^3.4.19"
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "tabWidth": 4,
+    "printWidth": 110,
+    "trailingComma": "es5",
+    "overrides": [{ "files": ["*.md", "*.yml"], "options": { "tabWidth": 2 } }]
+}

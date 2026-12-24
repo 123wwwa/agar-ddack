@@ -1,0 +1,37 @@
+rules_version = "2";
+
+// The game needs only two kinds of documents. Levels and experience are not among them: they are
+// stored by the server, because players could change everything that they are able to write here.
+service cloud.firestore {
+    match /databases/{database}/documents {
+        function isOwner(uid) {
+            return request.auth != null && request.auth.uid == uid;
+        }
+
+        function isProfile(profile) {
+            return profile.keys().hasOnly(["name", "introduction", "nameChanges"])
+                && profile.name is string && profile.name.size() <= 15
+                && profile.introduction is string && profile.introduction.size() <= 100
+                && profile.nameChanges is int;
+        }
+
+        // Public profile. The name can be set once and changed once.
+        match /users/{uid} {
+            allow get: if true;
+            allow create: if isOwner(uid)
+                && isProfile(request.resource.data)
+                && request.resource.data.nameChanges == 1;
+            allow update: if isOwner(uid)
+                && isProfile(request.resource.data)
+                && (request.resource.data.diff(resource.data).affectedKeys().hasOnly(["introduction"])
+                    || (request.resource.data.nameChanges == resource.data.nameChanges + 1
+                        && request.resource.data.nameChanges <= 2));
+            allow delete: if isOwner(uid);
+
+            // Settings, shortcuts and blocked players
+            match /private/preferences {
+                allow read, write: if isOwner(uid);
+            }
+        }
+    }
+}

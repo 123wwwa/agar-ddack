@@ -1,0 +1,18 @@
+아가딱 (AgarDDack)
+Copyright 2022-2026 the AgarDDack contributors
+
+The game server is based on Cigar (https://github.com/m-byte/Cigar), a fork of
+Ogar (https://github.com/forairan/Ogar).
+Copyright 2015 Devin Ryan
+Licensed under the Apache License, Version 2.0. The code has been changed and largely rewritten.
+
+This repository contains the following work of other people:
+
+- The font Pretendard (client/public/fonts/pretendard)
+  Copyright (c) 2021, Kil Hyung-jin (https://github.com/orioncactus/pretendard)
+  Licensed under the SIL Open Font License 1.1, see client/public/fonts/pretendard/LICENSE.txt
+
+The licenses of the packages that npm installs are part of those packages.
+
+This project has no connection to agar.io or Miniclip. Names and logos of other companies, such as
+the Discord logo, belong to their owners.
