@@ -92,6 +92,8 @@ test("a zombie turns humans into zombies", () => {
     const [zombie, human] = a.team === 0 ? [a, b] : [b, a];
     assert.equal(zombie.team, 0);
     assert.notEqual(human.team, 0);
+    // The first HERO appears at a random place now, and would cure the human
+    for (const hero of game.gameMode.heroes) game.removeNode(hero);
     game.moveNode(human.cells[0], 1000, 1000);
     game.moveNode(zombie.cells[0], 1000, 1000);
     for (let i = 0; i < 210; i++) game.tick();
