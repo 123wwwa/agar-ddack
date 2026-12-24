@@ -9,6 +9,18 @@ _A multiplayer browser game in the style of agar.io, with a Next.js client and a
 from November 2020 to December 2024 and had up to 7,000 weekly users. The user interface and this file are in Korean;
 the code, its comments and the [protocol documentation](docs/PROTOCOL.md) are in English._
 
+## 운영 당시 화면
+
+![agar.co.kr에서 크리스마스 모드로 플레이하는 화면](docs/images/game-2022-12.webp)
+
+_2022년 12월 24일, 소개 영상의 한 장면 (플레이: 쿠폰)_
+
+| 메인 화면 (2022년 12월)                            | 메뉴와 일일 랭킹 (2023년 1월)                                |
+| -------------------------------------------------- | ------------------------------------------------------------ |
+| ![2022년 메인 화면](docs/images/menu-2022-12.webp) | ![2023년 메뉴와 일일 랭킹](docs/images/ranking-2023-01.webp) |
+
+다른 이용자의 닉네임과 채팅은 가렸습니다. 지금 코드의 화면은 조금 다릅니다.
+
 ## 기능
 
 - 분열(2·4·8·16), 먹이 뱉기, 바이러스, 관전(자유 시점·플레이어 시점), 모바일 조이스틱
