@@ -2,13 +2,14 @@
 
 agar.io 방식의 실시간 멀티플레이 웹 게임입니다. Next.js 클라이언트와 Node.js 게임 서버가 한 저장소에 들어 있습니다.
 
-**2020년 11월부터 2024년 12월까지 `agar.co.kr`에서 실제로 운영했던 게임**으로, 가장 많을 때는 한 달에 7,000명 넘게
-이용했습니다(2024년 7월, Google Analytics 기준). 지금은 운영을 마쳤고, 그 코드를 정리해 오픈소스로 공개합니다.
+**2020년 11월부터 2024년 12월까지 `agar.co.kr`에서 실제로 운영했던 게임**입니다. 전성기였던 2020~2022년에는 주간
+사용자가 7,000명에 이르렀고(운영자의 기억), 기록이 남아 있는 2023년부터는 한 달에 최대 약 7,800명이
+이용했습니다(Google Analytics). 지금은 운영을 마쳤고, 그 코드를 정리해 오픈소스로 공개합니다.
 
 _A multiplayer browser game in the style of agar.io, with a Next.js client and a Node.js server. It ran at `agar.co.kr`
-from November 2020 to December 2024, with more than 7,000 monthly users at its peak (July 2024, Google Analytics). The
-user interface and this file are in Korean; the code, its comments and the [protocol documentation](docs/PROTOCOL.md)
-are in English._
+from November 2020 to December 2024. In its best days, 2020 to 2022, it had up to 7,000 users per week as its operator
+remembers; Google Analytics, in use since 2023, shows up to about 7,800 per month. The user interface and this file are
+in Korean; the code, its comments and the [protocol documentation](docs/PROTOCOL.md) are in English._
 
 ## 운영 당시 화면
 
@@ -24,7 +25,8 @@ _2022년 12월 24일, 소개 영상의 한 장면 (플레이: 쿠폰)_
 
 ### 조회수와 사용자 수
 
-Google Analytics로 집계한 2023년 1월~2024년 12월의 기록입니다. 그 전에는 집계하지 않아서 그래프에 0으로 나옵니다.
+Google Analytics로 집계한 2023년 1월~2024년 12월의 기록입니다. 전성기였던 그 전 기간은 집계가 남아 있지 않아서
+그래프에 0으로 나옵니다.
 
 | 항목             | 수                               |
 | ---------------- | -------------------------------- |
