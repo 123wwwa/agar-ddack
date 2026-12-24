@@ -2,12 +2,13 @@
 
 agar.io 방식의 실시간 멀티플레이 웹 게임입니다. Next.js 클라이언트와 Node.js 게임 서버가 한 저장소에 들어 있습니다.
 
-**2020년 11월부터 2024년 12월까지 `agar.co.kr`에서 실제로 운영했던 게임**으로, 주간 사용자는 최대 7,000명이었습니다. 지금은
-운영을 마쳤고, 그 코드를 정리해 오픈소스로 공개합니다.
+**2020년 11월부터 2024년 12월까지 `agar.co.kr`에서 실제로 운영했던 게임**으로, 가장 많을 때는 한 달에 7,000명 넘게
+이용했습니다(2024년 7월, Google Analytics 기준). 지금은 운영을 마쳤고, 그 코드를 정리해 오픈소스로 공개합니다.
 
 _A multiplayer browser game in the style of agar.io, with a Next.js client and a Node.js server. It ran at `agar.co.kr`
-from November 2020 to December 2024 and had up to 7,000 weekly users. The user interface and this file are in Korean;
-the code, its comments and the [protocol documentation](docs/PROTOCOL.md) are in English._
+from November 2020 to December 2024, with more than 7,000 monthly users at its peak (July 2024, Google Analytics). The
+user interface and this file are in Korean; the code, its comments and the [protocol documentation](docs/PROTOCOL.md)
+are in English._
 
 ## 운영 당시 화면
 
